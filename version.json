@@ -1,5 +1,5 @@
 {
-  "version": "1.1.2",
-  "notes_ar": "• إصلاح توقف التسجيل المفاجئ عند تغيّر الشاشة.\n• تنبيه عند توفر تحديث جديد، وزر للتحقق من التحديثات.\n• نوافذ تأكيد بتصميم لمحة بدون أصوات مزعجة.",
-  "notes_en": "• Fixed recording stopping unexpectedly when the display changes.\n• Update notice and a Check for updates button.\n• New confirmation dialogs without the Windows alert sound."
+  "version": "1.1.3",
+  "notes_ar": "مفضلة للمقاطع، وتقسيم حسب المجلد، ومكتبة أخف. التفاصيل كاملة في صفحة المتجر.",
+  "notes_en": "Favorites, group by folder, and a lighter library. Full details on the Store page."
 }
