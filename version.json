@@ -1,5 +1,5 @@
 {
-  "version": "1.1.4",
-  "notes_ar": "جهّز مقاطعك للديسكورد، ومقطع طولي للجوال، وشكل جديد للمعاينة، وإصلاح تعليق الشريط. التفاصيل كاملة في صفحة المتجر.",
-  "notes_en": "Prepare clips for Discord, vertical clips for phones, a new preview, and a fix for the stuck seek bar. Full details on the Store page."
+  "version": "1.1.5",
+  "notes_ar": "محرر جديد، والكاميرا مع التسجيل، ومسار مستقل لكل مصدر صوت، ومعاينة أسلس للمقاطع. التفاصيل كاملة في صفحة المتجر.",
+  "notes_en": "A new editor, camera recording, a separate track for each audio source, and smoother AV1 and HEVC preview. Full details on the Store page."
 }
